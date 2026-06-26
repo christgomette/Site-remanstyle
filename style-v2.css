@@ -1,0 +1,15 @@
+body {
+  background: linear-gradient(to bottom, yellow 50%, lightblue 50%);
+  margin: 0;
+  height: 100vh;
+}
+.bouton {
+  display: inline-block;
+  background: white;
+  color: black;        
+  padding: 10px;   
+  margin: 5px;           
+  text-decoration: none; 
+  border-radius: 8px;    
+}
+
